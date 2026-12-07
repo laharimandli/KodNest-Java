@@ -25,6 +25,5 @@ class ArrayListTraversing {
         for (Object i : al) {
             System.out.print(i + " ");
         }
-
     }
 }
