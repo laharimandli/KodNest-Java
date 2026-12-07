@@ -19,6 +19,8 @@ class LinkedList1 {
         System.out.println(l1);
         System.out.println(l1.get(2)); // index
         System.out.println(l1.size());
+        l1.remove(Integer.valueOf(999));
+        System.out.println(l1);
 
     }
 }
