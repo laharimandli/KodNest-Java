@@ -1,5 +1,5 @@
 
-import java.util.*;
+import java.util.ArrayDeque;
 
 class ArrayDeque1 {
 
